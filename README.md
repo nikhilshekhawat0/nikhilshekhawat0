@@ -16,7 +16,7 @@
 - JavaScript
 - HTML
 
-👥 **1** followers · **3** following
+👥 **5** followers · **4** following
 
 ## Tools I’m practicing
 
